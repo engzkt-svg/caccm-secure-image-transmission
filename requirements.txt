@@ -1,0 +1,8 @@
+numpy==2.5.3
+scipy==1.18.1
+scikit-image==0.26.0
+cryptography==50.0.1
+matplotlib==3.11.2
+pillow==12.3.0
+gradio
+nistrng==1.2.3
