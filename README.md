@@ -1,5 +1,7 @@
 # CACCM: Dynamic S-box and Bidirectional Diffusion-ChaCha20 Encryption with Context-Aware Channel Coding and Modulation
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24963753.svg)](https://doi.org/10.5281/zenodo.24963753)
+
 Source code and reproducibility material for the article
 **"[Paper title]"**, submitted to the *International Journal of Intelligent Engineering and Systems (IJIES)*.
 
@@ -67,7 +69,7 @@ Then open the local address printed in the terminal (normally http://127.0.0.1:7
 * Every run writes `reproducibility_artifact.zip`, which contains the configuration, seeds, derived S-boxes,
   LDPC matrices, controller thresholds, image identifiers, raw BER arrays and per-image / per-trial security
   metrics, with SHA-256 checksums of all files.
-* The artifact generated for the paper is attached to the GitHub release and archived on Zenodo: [DOI].
+* The artifact generated for the paper is attached to the GitHub release and archived on Zenodo: [10.5281/zenodo.24963753](https://doi.org/10.5281/zenodo.24963753).
 
 **Security note:** use only the public test key `securekey` when publishing results. The artifact contains the
 S-box derived from the key used in the run.
@@ -75,7 +77,7 @@ S-box derived from the key used in the run.
 ## Citation
 
 If you use this code, please cite the article (reference will be added after publication) and the archived
-software: [DOI].
+software: [10.5281/zenodo.24963753](https://doi.org/10.5281/zenodo.24963753).
 
 ## License
 

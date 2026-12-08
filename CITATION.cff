@@ -9,5 +9,5 @@ authors:
     given-names: Zahraa K.
     affiliation: "Al-Iraqia University, Baghdad, Iraq"
 repository-code: "https://github.com/engzkt-svg/caccm-secure-image-transmission"
-# After archiving on Zenodo, add:
-# doi: 10.5281/zenodo.XXXXXXX
+
+doi: 10.5281/zenodo.24963753
